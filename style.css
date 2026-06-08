@@ -1,0 +1,142 @@
+/* পুরো ওয়েবসাইটের ব্যাকগ্রাউন্ড এবং টেক্সট কালার ঠিক করা */
+body {
+    background-color: #0f172a; /* চমৎকার মডার্ন ডার্ক ব্লু কালার */
+    color: #f8fafc; /* ধবধবে সাদা নয়, চোখের জন্য আরামদায়ক হালকা সাদা */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* মডার্ন ফন্ট */
+     padding: 0;
+margin: 0;
+
+/* চারপাশ থেকে একটু জায়গা ছেড়ে সুন্দর করে সাজানোর জন্য */
+}
+
+/* হেডিং বা নামটিকে একটু আকর্ষণীয় করা */
+h1 {
+    color: #38bdf8; /* সুন্দর স্কাই ব্লু (আকাশি) কালার */
+    margin-bottom: 20px; /* নিচের প্যারাগ্রাফ থেকে একটু দূরত্ব তৈরি করা */
+}/* বাটনটিকে সুন্দর করা */
+.hire-btn {
+    display: inline-block;
+    background-color: #38bdf8; /* আকাশি ব্যাকগ্রাউন্ড */
+    color: #0f172a; /* ভেতরের লেখা হবে কালো/ডার্ক */
+    padding: 12px 25px; /* বাটনের ভেতর উপর-নিচে ও ডানে-বামে জায়গা তৈরি করা */
+    text-decoration: none; /* নিচের সাধারণ আন্ডারলাইনটি মুছে ফেলা */
+    font-weight: bold; /* লেখাটি মোটা করা */
+    border-radius: 5px; /* কোণাগুলো হালকা গোল বা স্মুথ করা */
+    margin-top: 20px; /* উপরের প্যারাগ্রাফ থেকে বাটনটিকে একটু নিচে নামানো */
+}
+/* বাটনের ওপর মাউস নিলে যা ঘটবে */
+.hire-btn:hover {
+    background-color: #0ea5e9; /* মাউস নিলে আকাশি কালারটা একটু গাঢ় বা ডার্ক হবে */
+    cursor: pointer; /* মাউসটা তীরের বদলে হাতের চিহ্নে রূপান্তর হবে */
+    transition: 0.3s; /* কালারটা হুট করে চেঞ্জ না হয়ে ০.৩ সেকেন্ডে স্মুথভাবে চেঞ্জ হবে */
+}
+/* স্কিলস সেকশনের ডিজাইন */
+.skills-section {
+    margin-top: 50px; /* উপরের বাটন থেকে পুরো সেকশনটাকে একটু নিচে নামানো */
+}
+
+.skills-section h2 {
+    color: #f8fafc; /* হেডিংয়ের কালার সাদা */
+    margin-bottom: 20px;
+}
+
+/* স্কিল বক্সগুলো পাশাপাশি সুন্দর করে সাজানো */
+.skills-container {
+    display: flex;
+    gap: 15px; /* বক্সগুলোর মধ্যকার দূরত্ব */
+    flex-wrap: wrap; /* স্ক্রিন ছোট হলে বক্সগুলো নিজে থেকেই নিচে নেমে যাবে */
+}
+
+/* একেকটি স্কিল কার্ডের ডিজাইন */
+.skill-box {
+    background-color: #1e293b; /* হালকা ডার্ক ব্যাকগ্রাউন্ড */
+    color: #38bdf8; /* লেখার কালার আকাশি */
+    padding: 10px 20px;
+    font-weight: 600;
+    border-radius: 8px; /* কোণাগুলো গোল করা */
+    border: 1px solid #334155; /* হালকা বর্ডার বা দাগ */
+}
+/* স্কিল বক্সের ওপর মাউস নিলে যা ঘটবে */
+.skill-box:hover {
+    background-color: #38bdf8; /* মাউস নিলে ব্যাকগ্রাউন্ড আকাশি হয়ে যাবে */
+    color: #0f172a; /* ভেতরের লেখা ডার্ক ব্লু হয়ে যাবে */
+    border-color: #38bdf8; /* বর্ডারের কালারও চেঞ্জ হবে */
+    transform: translateY(-5px); /* বক্সটি হালকা একটু উপরের দিকে ভেসে উঠবে */
+    transition: all 0.3s ease; /* পুরো পরিবর্তনটি ০.৩ সেকেন্ডে খুব স্মুথলি হবে */
+}
+/* কন্টাক্ট সেকশনের ডিজাইন */
+.contact-section {
+    margin-top: 60px; /* উপরের স্কিল সেকশন থেকে দূরত্ব */
+    padding: 40px;
+    background-color: #1e293b; /* হালকা ডার্ক ব্যাকগ্রাউন্ড বক্স */
+    border-radius: 12px;
+    text-align: center; /* ভেতরের সব লেখা মাঝখানে নিয়ে আসা */
+}
+
+.contact-section h2 {
+    color: #38bdf8; /* সুন্দর আকাশি কালার */
+    margin-bottom: 10px;
+}
+
+.contact-section p {
+    color: #94a3b8; /* হালকা ধূসর রঙের টেক্সট */
+    margin-bottom: 25px;
+}
+
+/* কন্টাক্ট ইমেইল লিংকটিকে বাটনের মতো করা */
+.contact-email {
+    color: #f8fafc;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 2px solid #38bdf8; /* ইমেইলের নিচে একটি সুন্দর আকাশি দাগ */
+    padding-bottom: 5px;
+    transition: all 0.3s ease;
+}
+
+/* ইমেইলের ওপর মাউস নিলে যা ঘটবে */
+.contact-email:hover {
+    color: #38bdf8;
+    border-bottom-color: transparent; /* মাউস নিলে নিচের দাগটি গায়েব হয়ে যাবে */
+}
+/* নেভিগেশন বার ডিজাইন */
+.navbar {
+    display: flex;
+    justify-content: space-between; /* লোগো বামে আর মেনু ডানে পাঠাতে */
+    align-items: center;
+    background-color: #1e293b; /* হালকা ডার্ক ব্যাকগ্রাউন্ড */
+    padding: 20px 50px;
+}
+
+.navbar .logo {
+    color: #38bdf8; /* লোগোর কালার আকাশি */
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none; /* তালিকার ডটগুলো মুছে ফেলতে */
+    gap: 25px; /* মেনুগুলোর ভেতরের দূরত্ব */
+}
+
+.nav-links a {
+    color: #f8fafc;
+    text-decoration: none; /* আন্ডারলাইন মুছতে */
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+/* মেনুর ওপর মাউস নিলে কালার চেঞ্জ হবে */
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/* আগের কনটেন্টগুলোকে (নাম, বাটন) স্ক্রিনের বর্ডার থেকে একটু ভেতরে রাখার জন্য */
+body > h1, body > p, body > .hire-btn, body > .skills-section, body > .contact-section {
+    margin-left: 50px;
+    margin-right: 50px;
+}
+body > h1 {
+    margin-top: 50px; /* নামটিকে মেনু বার থেকে একটু নিচে নামাতে */
+}
